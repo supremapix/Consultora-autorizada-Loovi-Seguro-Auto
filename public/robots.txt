@@ -19,4 +19,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://loovi-barbara-duraes.com.br/sitemap.xml
+Sitemap: https://www.consultoraloovi.com.br/sitemap.xml

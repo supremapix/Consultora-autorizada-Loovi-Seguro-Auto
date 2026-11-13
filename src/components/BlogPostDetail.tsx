@@ -14,11 +14,11 @@ interface Props {
 export const BlogPostDetail: React.FC<Props> = ({ post, onNavigate }) => {
   const pageTitle = `${post.title} | Blog Loovi Curitiba`;
   const pageDescription = post.summary;
-  const canonicalUrl = `https://loovi-barbara-duraes.com.br/blog/${post.slug}`;
+  const canonicalUrl = `https://www.consultoraloovi.com.br/blog/${post.slug}`;
 
   const breadcrumbItems = [
-    { name: 'Início', url: 'https://loovi-barbara-duraes.com.br/' },
-    { name: 'Blog', url: 'https://loovi-barbara-duraes.com.br/blog' },
+    { name: 'Início', url: 'https://www.consultoraloovi.com.br/' },
+    { name: 'Blog', url: 'https://www.consultoraloovi.com.br/blog' },
     { name: post.title, url: canonicalUrl }
   ];
 

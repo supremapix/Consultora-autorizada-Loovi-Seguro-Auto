@@ -15,7 +15,7 @@ export const BairrosIndex: React.FC<Props> = ({ onNavigate }) => {
 
   const pageTitle = "Seguro Auto em Todos os 75 Bairros de Curitiba | Loovi Bárbara Durães";
   const pageDescription = "Guia completo do Seguro Auto Loovi para os 75 bairros oficiais e regiões de Curitiba/PR. Guincho 24h, 100% da FIPE, sem análise de perfil. Encontre seu bairro.";
-  const canonicalUrl = "https://loovi-barbara-duraes.com.br/bairros-curitiba";
+  const canonicalUrl = "https://www.consultoraloovi.com.br/bairros-curitiba";
 
   const zones = ['Todas', 'Central', 'Norte', 'Sul', 'Leste', 'Oeste'];
 

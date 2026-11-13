@@ -15,11 +15,11 @@ interface Props {
 export const RegiaoDetail: React.FC<Props> = ({ regiao, onNavigate }) => {
   const pageTitle = `Seguro Auto Loovi na ${regiao.name} (${regiao.parentBairro}) | Bárbara Durães`;
   const pageDescription = `Seguro veicular na ${regiao.name}, região do ${regiao.parentBairro} em Curitiba. 100% digital, sem análise de perfil, com Guincho 24h e 100% da FIPE. Cotar via WhatsApp.`;
-  const canonicalUrl = `https://loovi-barbara-duraes.com.br/regiao/${regiao.slug}`;
+  const canonicalUrl = `https://www.consultoraloovi.com.br/regiao/${regiao.slug}`;
 
   const breadcrumbItems = [
-    { name: 'Início', url: 'https://loovi-barbara-duraes.com.br/' },
-    { name: 'Bairros de Curitiba', url: 'https://loovi-barbara-duraes.com.br/bairros-curitiba' },
+    { name: 'Início', url: 'https://www.consultoraloovi.com.br/' },
+    { name: 'Bairros de Curitiba', url: 'https://www.consultoraloovi.com.br/bairros-curitiba' },
     { name: regiao.name, url: canonicalUrl }
   ];
 

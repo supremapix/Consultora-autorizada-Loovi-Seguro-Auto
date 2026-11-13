@@ -13,7 +13,7 @@ export const CidadesIndex: React.FC<Props> = ({ onNavigate }) => {
 
   const pageTitle = "Seguro Auto na Região Metropolitana de Curitiba (15 Cidades) | Loovi";
   const pageDescription = "Seguro veicular para São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo, Fazenda Rio Grande e toda a RMC. Guincho 24h em rodovias, 100% FIPE e sem análise de perfil.";
-  const canonicalUrl = "https://loovi-barbara-duraes.com.br/cidades-regiao-metropolitana";
+  const canonicalUrl = "https://www.consultoraloovi.com.br/cidades-regiao-metropolitana";
 
   const filteredCidades = CIDADES_METROPOLITANAS.filter(c =>
     c.name.toLowerCase().includes(searchTerm.toLowerCase()) ||

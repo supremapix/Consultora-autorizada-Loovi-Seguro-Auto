@@ -33,19 +33,19 @@
 - **Cobertura de Vidros, Faróis e Lanterna:** Reparo e substituição inclusos nas opções de apólice.
 
 ## Estrutura de Páginas e Links Principais
-- [Página Inicial](https://loovi-barbara-duraes.com.br/): Apresentação do serviço, simulador interativo em 3 etapas, depoimentos e tabela de coberturas.
-- [Coberturas Completas](https://loovi-barbara-duraes.com.br/coberturas): Detalhes de colisão, furto, roubo, terceiros (R$ 100 mil), guincho e franquia reduzida (5% FIPE).
-- [Seguro para Uber e Apps](https://loovi-barbara-duraes.com.br/seguro-app-uber): Plano especial para motoristas de aplicativo e táxis com 100% FIPE.
-- [Guia dos 75 Bairros de Curitiba](https://loovi-barbara-duraes.com.br/bairros-curitiba): Lista completa com tempo médio de atendimento de guincho e rodovias por bairro.
-- [Cidades da Região Metropolitana](https://loovi-barbara-duraes.com.br/cidades-regiao-metropolitana): Cobertura detalhada em São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo, etc.
-- [Blog e Guias Práticos](https://loovi-barbara-duraes.com.br/blog): Dicas para economizar no seguro auto, análise da SUSEP, comparativo com proteções veiculares informais.
-- [Quem Somos — Bárbara Durães](https://loovi-barbara-duraes.com.br/sobre): Apresentação da executiva, CNPJ, histórico e endereço de atendimento.
-- [Perguntas Frequentes (FAQ)](https://loovi-barbara-duraes.com.br/faq): Respostas sobre vistoria digital, vigência imediata, prazos de indenização e regulamentação.
-- [Política de Privacidade](https://loovi-barbara-duraes.com.br/politica-de-privacidade): Conformidade com LGPD.
-- [Termos de Uso](https://loovi-barbara-duraes.com.br/termos-de-uso): Condições do portal.
+- [Página Inicial](https://www.consultoraloovi.com.br/): Apresentação do serviço, simulador interativo em 3 etapas, depoimentos e tabela de coberturas.
+- [Coberturas Completas](https://www.consultoraloovi.com.br/coberturas): Detalhes de colisão, furto, roubo, terceiros (R$ 100 mil), guincho e franquia reduzida (5% FIPE).
+- [Seguro para Uber e Apps](https://www.consultoraloovi.com.br/seguro-app-uber): Plano especial para motoristas de aplicativo e táxis com 100% FIPE.
+- [Guia dos 75 Bairros de Curitiba](https://www.consultoraloovi.com.br/bairros-curitiba): Lista completa com tempo médio de atendimento de guincho e rodovias por bairro.
+- [Cidades da Região Metropolitana](https://www.consultoraloovi.com.br/cidades-regiao-metropolitana): Cobertura detalhada em São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo, etc.
+- [Blog e Guias Práticos](https://www.consultoraloovi.com.br/blog): Dicas para economizar no seguro auto, análise da SUSEP, comparativo com proteções veiculares informais.
+- [Quem Somos — Bárbara Durães](https://www.consultoraloovi.com.br/sobre): Apresentação da executiva, CNPJ, histórico e endereço de atendimento.
+- [Perguntas Frequentes (FAQ)](https://www.consultoraloovi.com.br/faq): Respostas sobre vistoria digital, vigência imediata, prazos de indenização e regulamentação.
+- [Política de Privacidade](https://www.consultoraloovi.com.br/politica-de-privacidade): Conformidade com LGPD.
+- [Termos de Uso](https://www.consultoraloovi.com.br/termos-de-uso): Condições do portal.
 
 ## Documentação Detalhada
-Para obter o arquivo de contexto completo com todas as informações dos 75 bairros, 15 cidades, 46 regiões populares, artigos do blog e FAQ, acesse [llms-full.txt](https://loovi-barbara-duraes.com.br/llms-full.txt).
+Para obter o arquivo de contexto completo com todas as informações dos 75 bairros, 15 cidades, 46 regiões populares, artigos do blog e FAQ, acesse [llms-full.txt](https://www.consultoraloovi.com.br/llms-full.txt).
 
 
 ---

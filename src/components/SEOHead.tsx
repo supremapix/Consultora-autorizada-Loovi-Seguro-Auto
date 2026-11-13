@@ -4,7 +4,7 @@ import { CONSULTANT_INFO } from '../constants';
 export function SEOHead() {
   const pageTitle = "Seguro Auto Loovi em Curitiba | Consultora Barbara Duraes";
   const pageDescription = "Seguro auto 100% digital, sem análise de perfil e sem burocracia. Assistência 24h, carro reserva, furto e roubo. Atendimento online em Curitiba e todo o Brasil. Faça sua cotação.";
-  const canonicalUrl = "https://loovi-barbara-duraes.com.br";
+  const canonicalUrl = "https://www.consultoraloovi.com.br";
   const ogImageUrl = "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&h=630&q=80";
 
   const insuranceAgencySchema = {

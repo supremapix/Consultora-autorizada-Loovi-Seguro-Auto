@@ -15,11 +15,11 @@ interface Props {
 export const CidadeDetail: React.FC<Props> = ({ cidade, onNavigate }) => {
   const pageTitle = `Seguro Auto Loovi em ${cidade.name} | Cotação com Bárbara Durães`;
   const pageDescription = `Seguro veicular em ${cidade.name} (Região Metropolitana de Curitiba). Atendimento 100% digital, sem análise de perfil, com Guincho 24h em ~${cidade.avgArrivalMinutes} min e 100% da FIPE. Simule online.`;
-  const canonicalUrl = `https://loovi-barbara-duraes.com.br/cidade/${cidade.slug}`;
+  const canonicalUrl = `https://www.consultoraloovi.com.br/cidade/${cidade.slug}`;
 
   const breadcrumbItems = [
-    { name: 'Início', url: 'https://loovi-barbara-duraes.com.br/' },
-    { name: 'Região Metropolitana de Curitiba', url: 'https://loovi-barbara-duraes.com.br/cidades-regiao-metropolitana' },
+    { name: 'Início', url: 'https://www.consultoraloovi.com.br/' },
+    { name: 'Região Metropolitana de Curitiba', url: 'https://www.consultoraloovi.com.br/cidades-regiao-metropolitana' },
     { name: cidade.name, url: canonicalUrl }
   ];
 

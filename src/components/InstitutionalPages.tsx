@@ -20,7 +20,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
         <Helmet>
           <title>Quem Somos | Barbara Duraes Consultora Autorizada Loovi Curitiba</title>
           <meta name="description" content="Conheça a trajetória de Bárbara Durães, consultora autorizada Loovi Seguro Auto em Curitiba, com atendimento 100% online, transparente e humanizado." />
-          <link rel="canonical" href="https://loovi-barbara-duraes.com.br/sobre" />
+          <link rel="canonical" href="https://www.consultoraloovi.com.br/sobre" />
         </Helmet>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -94,7 +94,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
         <Helmet>
           <title>Perguntas Frequentes (FAQ) | Seguro Loovi Curitiba</title>
           <meta name="description" content="Tire todas as suas dúvidas sobre o Seguro Auto Loovi em Curitiba: vigência, SUSEP, rastreador, franquia, sinistros e cancelamento." />
-          <link rel="canonical" href="https://loovi-barbara-duraes.com.br/faq" />
+          <link rel="canonical" href="https://www.consultoraloovi.com.br/faq" />
         </Helmet>
 
         <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -144,7 +144,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
         <Helmet>
           <title>Coberturas Completas | Seguro Auto Loovi Curitiba</title>
           <meta name="description" content="Tabela detalhada de coberturas do Seguro Auto Loovi: colisão, furto, roubo, danos a terceiros até R$ 100.000, vidros e faróis, guincho 24h e carro reserva." />
-          <link rel="canonical" href="https://loovi-barbara-duraes.com.br/coberturas" />
+          <link rel="canonical" href="https://www.consultoraloovi.com.br/coberturas" />
         </Helmet>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -203,7 +203,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
         <Helmet>
           <title>Seguro Auto para Uber, 99 e Aplicativos em Curitiba | Loovi</title>
           <meta name="description" content="Seguro especial para motoristas de aplicativo (Uber, 99, Indrive e Táxi) em Curitiba. 100% da Tabela FIPE, sem análise de perfil e com carro reserva." />
-          <link rel="canonical" href="https://loovi-barbara-duraes.com.br/seguro-app-uber" />
+          <link rel="canonical" href="https://www.consultoraloovi.com.br/seguro-app-uber" />
         </Helmet>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -268,7 +268,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
         <Helmet>
           <title>Política de Privacidade e LGPD | Consultora Loovi Curitiba</title>
           <meta name="description" content="Política de privacidade e proteção de dados pessoais (LGPD) da consultora autorizada Bárbara Durães." />
-          <link rel="canonical" href="https://loovi-barbara-duraes.com.br/privacidade" />
+          <link rel="canonical" href="https://www.consultoraloovi.com.br/privacidade" />
         </Helmet>
 
         <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -304,7 +304,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
       <Helmet>
         <title>Termos de Uso | Consultora Loovi Curitiba</title>
         <meta name="description" content="Termos e condições de uso do site de divulgação da consultora autorizada Bárbara Durães." />
-        <link rel="canonical" href="https://loovi-barbara-duraes.com.br/termos" />
+        <link rel="canonical" href="https://www.consultoraloovi.com.br/termos" />
       </Helmet>
 
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">

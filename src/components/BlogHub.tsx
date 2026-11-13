@@ -14,7 +14,7 @@ export const BlogHub: React.FC<Props> = ({ onNavigate }) => {
 
   const pageTitle = "Blog & Guia do Seguro Auto Loovi em Curitiba | Bárbara Durães";
   const pageDescription = "Artigos, comparativos e orientações para economizar no seguro auto em Curitiba, seguro para Uber e 99, cobertura contra terceiros, tabela FIPE e SUSEP.";
-  const canonicalUrl = "https://loovi-barbara-duraes.com.br/blog";
+  const canonicalUrl = "https://www.consultoraloovi.com.br/blog";
 
   const categories = ['Todas', 'Economia & Dicas', 'Avaliação & Guia', 'Motoristas de App', 'Comparativo', 'Especialidades'];
 
