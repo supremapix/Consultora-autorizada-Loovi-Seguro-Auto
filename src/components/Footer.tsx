@@ -8,32 +8,32 @@ interface FooterProps {
 
 export function SupremaCredit() {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-4 border-t border-slate-200 flex justify-center items-center">
-      <div className="bg-slate-50 border border-slate-200 rounded-full px-6 py-2.5 shadow-sm flex items-center justify-center transition-all duration-300">
-        <p className="text-slate-700 hover:text-slate-900 transition-colors duration-200 text-xs sm:text-sm font-bold flex flex-wrap items-center justify-center gap-2">
-          <span>Desenvolvido com</span> 
-          <Heart 
-            size={14} 
-            className="text-red-500 animate-pulse shrink-0" 
-          /> 
-          <span>por</span>
-          <a 
-            id="developer-suprema-link"
-            href="https://supremasite.com.br" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="text-[#00875A] hover:underline font-extrabold inline-flex items-center gap-2 cursor-pointer"
-          >
-            Suprema Sites Express
-            <img 
-              src="https://img.supremamidia.com/suprema-img.png" 
-              alt="Suprema" 
-              className="h-[18px] w-auto inline shrink-0" 
-              referrerPolicy="no-referrer"
+    <div className="mt-8">
+      <a
+        id="developer-suprema-link"
+        href="https://www.supremasite.com.br"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block rounded-3xl bg-gradient-to-r from-[#00875A] via-[#0AA36B] to-[#6D2DBF] px-4 py-8 sm:py-10 shadow-lg hover:shadow-xl transition-shadow duration-300 cursor-pointer"
+      >
+        <div className="max-w-7xl mx-auto flex flex-col items-center justify-center gap-4 text-center">
+          <img
+            src="https://img.supremamidia.com/suprema-img.png"
+            alt="Suprema Sites Express"
+            className="h-16 sm:h-20 md:h-24 w-auto max-w-[85vw] object-contain drop-shadow-lg"
+            referrerPolicy="no-referrer"
+          />
+          <p className="text-white font-extrabold text-base sm:text-lg md:text-xl flex flex-wrap items-center justify-center gap-2">
+            <span>Desenvolvido com</span>
+            <Heart
+              size={22}
+              className="text-red-400 animate-pulse shrink-0"
             />
-          </a>
-        </p>
-      </div>
+            <span>por</span>
+            <span className="underline underline-offset-4">Suprema Sites Express</span>
+          </p>
+        </div>
+      </a>
     </div>
   );
 }
