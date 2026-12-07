@@ -1,6 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { CONSULTANT_INFO, LOOVI_CHANNELS, COVERAGES, FAQ_ITEMS } from '../constants';
+import { getFaqSchema } from '../data/seoSchemas';
 import { ShieldCheck, Phone, Mail, MapPin, CheckCircle2, MessageCircle, HelpCircle, FileText, ArrowRight } from 'lucide-react';
 import { QuizCotacao } from './QuizCotacao';
 import { HomeImagesShowcase } from './HomeImagesShowcase';
@@ -95,6 +96,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
           <title>Perguntas Frequentes (FAQ) | Seguro Loovi Curitiba</title>
           <meta name="description" content="Tire todas as suas dúvidas sobre o Seguro Auto Loovi em Curitiba: vigência, SUSEP, rastreador, franquia, sinistros e cancelamento." />
           <link rel="canonical" href="https://www.consultoraloovi.com.br/faq" />
+          <script type="application/ld+json">{JSON.stringify(getFaqSchema(FAQ_ITEMS))}</script>
         </Helmet>
 
         <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">

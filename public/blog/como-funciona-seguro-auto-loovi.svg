@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Como funciona o seguro auto Loovi — capa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3F1568"/>
+      <stop offset="0.55" stop-color="#6D2DBF"/>
+      <stop offset="1" stop-color="#481773"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="220" fill="#ffffff" opacity="0.06"/>
+  <circle cx="120" cy="700" r="180" fill="#ffffff" opacity="0.05"/>
+  <circle cx="980" cy="620" r="90" fill="#2ED9A0" opacity="0.10"/>
+
+  <!-- badge -->
+  <rect x="60" y="52" width="330" height="46" rx="23" fill="#2ED9A0"/>
+  <text x="225" y="82" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#131522" letter-spacing="2">GUIA COMPLETO</text>
+
+  <!-- title -->
+  <text x="60" y="180" font-family="Poppins, Arial, sans-serif" font-size="66" font-weight="700" fill="#ffffff">Como funciona o</text>
+  <text x="60" y="256" font-family="Poppins, Arial, sans-serif" font-size="66" font-weight="700" fill="#ffffff">seguro auto Loovi</text>
+  <text x="60" y="312" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="500" fill="#B7F5DD">Contratação, vistoria digital e acionamento</text>
+
+  <!-- car -->
+  <ellipse cx="600" cy="700" rx="480" ry="18" fill="#000000" opacity="0.20"/>
+  <path d="M170 600 C170 565 200 545 270 535 L350 525 C395 480 455 460 540 460 L700 460 C775 460 835 480 885 505 L970 525 C1020 535 1040 560 1040 595 L1040 605 C1040 625 1025 635 1005 635 L200 635 C180 635 170 620 170 600 Z" fill="#ffffff"/>
+  <path d="M380 520 C420 480 470 470 530 470 L540 520 Z" fill="#6D2DBF" opacity="0.85"/>
+  <path d="M580 470 L690 470 C750 470 800 485 840 505 L850 520 L580 520 Z" fill="#6D2DBF" opacity="0.85"/>
+  <path d="M560 525 L560 630" stroke="#6D2DBF" stroke-width="3" opacity="0.25"/>
+  <rect x="1000" y="565" width="34" height="14" rx="7" fill="#2ED9A0"/>
+  <rect x="172" y="565" width="22" height="12" rx="6" fill="#E5484D" opacity="0.9"/>
+  <circle cx="350" cy="635" r="58" fill="#131522"/>
+  <circle cx="350" cy="635" r="26" fill="#E5E7EB"/>
+  <circle cx="350" cy="635" r="10" fill="#6D2DBF"/>
+  <circle cx="850" cy="635" r="58" fill="#131522"/>
+  <circle cx="850" cy="635" r="26" fill="#E5E7EB"/>
+  <circle cx="850" cy="635" r="10" fill="#6D2DBF"/>
+
+  <!-- chips -->
+  <rect x="60" y="726" width="180" height="44" rx="22" fill="#ffffff" opacity="0.14"/>
+  <text x="150" y="755" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">100% FIPE</text>
+  <rect x="260" y="726" width="220" height="44" rx="22" fill="#ffffff" opacity="0.14"/>
+  <text x="370" y="755" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">Vistoria digital</text>
+  <rect x="500" y="726" width="280" height="44" rx="22" fill="#ffffff" opacity="0.14"/>
+  <text x="640" y="755" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">Sem análise de perfil</text>
+
+  <!-- footer -->
+  <rect x="0" y="784" width="1200" height="6" fill="#2ED9A0"/>
+  <rect x="0" y="790" width="1200" height="110" fill="#ffffff"/>
+  <text x="40" y="852" font-family="Poppins, Arial, sans-serif" font-size="46" font-weight="700" fill="#6D2DBF">LOOVI</text>
+  <text x="42" y="882" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#6B7280" letter-spacing="3">SEGURO AUTO • CURITIBA</text>
+  <text x="1160" y="850" text-anchor="end" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700" fill="#131522">(41) 99232-8005</text>
+  <text x="1160" y="882" text-anchor="end" font-family="Poppins, Arial, sans-serif" font-size="20" fill="#4B5563">Rua São Pedro, 593 — Apto 504, Cabral — Curitiba/PR</text>
+</svg>

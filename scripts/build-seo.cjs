@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const DOMAIN = 'https://loovi-barbara-duraes.com.br';
+const DOMAIN = 'https://www.consultoraloovi.com.br';
 const TODAY = new Date().toISOString().split('T')[0];
 
 function parseTsArray(filePath, varName) {

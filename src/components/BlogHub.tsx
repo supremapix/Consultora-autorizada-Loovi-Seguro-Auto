@@ -89,6 +89,9 @@ export const BlogHub: React.FC<Props> = ({ onNavigate }) => {
               className="bg-slate-50 border border-slate-200 hover:border-[#6D2DBF] hover:bg-white rounded-3xl p-6 sm:p-8 transition-all cursor-pointer group hover:-translate-y-1 shadow-sm hover:shadow-md flex flex-col justify-between"
             >
               <div>
+                {post.image && (
+                  <img src={post.image} alt={post.title} className="w-full h-auto rounded-2xl border border-slate-200 mb-5" loading="lazy" />
+                )}
                 <div className="flex items-center justify-between mb-4">
                   <span className="px-3 py-1 rounded-full bg-[#6D2DBF]/10 text-[#6D2DBF] text-xs font-bold uppercase border border-[#6D2DBF]/20">
                     {post.category}

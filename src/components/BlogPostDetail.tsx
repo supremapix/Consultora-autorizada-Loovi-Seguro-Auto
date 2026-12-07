@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { BlogPost } from '../data/blogData';
 import { CONSULTANT_INFO } from '../constants';
-import { getArticleSchema, getBreadcrumbSchema } from '../data/seoSchemas';
+import { getArticleSchema, getBreadcrumbSchema, getFaqSchema } from '../data/seoSchemas';
 import { Clock, UserCheck, Calendar, ArrowLeft, MessageCircle, ArrowRight } from 'lucide-react';
 import { HomeImagesShowcase } from './HomeImagesShowcase';
 
@@ -36,9 +36,11 @@ export const BlogPostDetail: React.FC<Props> = ({ post, onNavigate }) => {
         <meta property="og:description" content={pageDescription} />
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:type" content="article" />
+        {post.image && <meta property="og:image" content={`https://www.consultoraloovi.com.br${post.image}`} />}
 
         <script type="application/ld+json">{JSON.stringify(getArticleSchema(post.title, post.summary, post.author, post.date, canonicalUrl))}</script>
         <script type="application/ld+json">{JSON.stringify(getBreadcrumbSchema(breadcrumbItems))}</script>
+        {post.faq && <script type="application/ld+json">{JSON.stringify(getFaqSchema(post.faq))}</script>}
       </Helmet>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-xs sm:text-sm text-slate-600 flex items-center gap-2">
@@ -74,6 +76,13 @@ export const BlogPostDetail: React.FC<Props> = ({ post, onNavigate }) => {
               </span>
             </div>
           </div>
+
+          {post.image && (
+            <figure className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
+              <img src={post.image} alt={post.title} className="w-full h-auto" loading="lazy" />
+              <figcaption className="px-4 py-2 text-xs text-slate-500 bg-slate-50">Imagem ilustrativa — Seguro Auto Loovi em Curitiba | Bárbara Durães (41) 99232-8005</figcaption>
+            </figure>
+          )}
 
           <div className="prose max-w-none text-slate-700 space-y-6 leading-relaxed text-base sm:text-lg font-normal">
             {post.content.split('\n\n').map((paragraph, idx) => {
