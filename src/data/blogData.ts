@@ -429,4 +429,206 @@ Sim. A cobertura inclui reparo e substituição de para-brisa, vidros laterais e
 A assistência 24 horas inclui guincho, socorro mecânico, pane elétrica, pane seca (falta de combustível), chaveiro, troca de pneus, recarga de bateria e hotel para os ocupantes, em todo o Brasil, pela central 0800 948 4888.
 `
   }
+,{
+    slug: 'seguro-auto-carro-popular-curitiba',
+    title: 'Seguro Auto para Carro Popular em Curitiba: Como Proteger sem Pagar Caro',
+    summary: 'Guia para donos de carro popular em Curitiba: por que o seguro tradicional encarece, como funciona a assinatura mensal Loovi sem análise de perfil e o que conferir antes de contratar.',
+    category: 'Economia & Dicas',
+    date: '2026-12-13',
+    author: 'Barbara Duraes',
+    readTime: '7 min de leitura',
+    keywords: ['seguro auto carro popular curitiba', 'seguro carro popular barato', 'seguro hatch popular curitiba', 'seguro auto sem analise de perfil curitiba'],
+    image: '/blog/seguro-auto-carro-popular-curitiba.svg',
+    faq: [
+      { q: 'Carro popular paga seguro mais barato?', a: 'Depende do modelo e das coberturas escolhidas. Na Loovi, os planos começam a partir de R$ 98,56 por mês e o valor varia conforme o veículo e as coberturas, como Danos a Terceiros de R$ 100 mil, Carro Reserva ou Vidros. A cotação com a consultora mostra o valor do seu carro antes de qualquer compromisso.' },
+      { q: 'Quem mora no Pinheirinho ou no Sítio Cercado paga mais caro na Loovi?', a: 'Não. A Loovi não faz análise de perfil do condutor: idade, gênero, estado civil e o CEP do bairro não alteram o valor da mensalidade, e não há consulta ao SPC ou Serasa.' },
+      { q: 'Carro popular antigo é aceito?', a: 'Sim. São aceitos veículos fabricados a partir de 1986, incluindo carros rebaixados, com kit GNV, com passagem por leilão e modificados, com vistoria digital pelo aplicativo.' },
+      { q: 'A indenização de carro popular é de 100% da FIPE?', a: 'Sim. Em caso de perda total, roubo ou furto, a indenização publicada é de 100% do valor da Tabela FIPE, inclusive para motoristas de Uber, 99 e táxi.' },
+      { q: 'Como faço a cotação do meu carro popular?', a: 'Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005. A cotação é sem compromisso e leva menos de 3 minutos, informando o modelo e o ano do veículo.' }
+    ],
+    content: `
+# Seguro Auto para Carro Popular em Curitiba: Como Proteger sem Pagar Caro
+
+Quem tem um carro popular em Curitiba conhece o dilema: o veículo é o meio de transporte da família, do trabalho e, muitas vezes, a ferramenta de renda — mas o seguro tradicional costuma custar uma fração alta do valor do próprio carro. Resultado: muita gente roda sem proteção no Centro, no Portão, no Boqueirão e em toda a Região Metropolitana, assumindo sozinha o risco de uma colisão, de um roubo ou de um dano a terceiros.
+
+Neste guia, a consultora autorizada Bárbara Durães explica por que o seguro do carro popular encarece nas seguradoras tradicionais e como o modelo da Loovi muda essa conta, sem abrir mão das coberturas essenciais.
+
+---
+
+## 1. Por que o seguro tradicional pesa tanto no carro popular
+
+Nas seguradoras tradicionais, o preço não depende só do carro. Entram na conta a idade do condutor, o estado civil, o bairro onde o veículo dorme, a existência de garagem coberta e até o histórico de crédito. Para quem mora no Sítio Cercado, no Tatuquara ou na Cidade Industrial (CIC), por exemplo, o CEP pode encarecer a apólice mesmo que o carro seja um hatch popular de valor modesto.
+
+Some a isso o modelo de apólice anual: o valor do ano inteiro é lançado no cartão de crédito de uma vez, bloqueando o limite que a família precisaria para outras emergências. É essa combinação — análise de perfil mais pagamento anual travando o cartão — que faz o seguro parecer inviável para o dono do carro popular.
+
+---
+
+## 2. Como a Loovi trata o carro popular
+
+A Loovi inverte a lógica em três pontos publicados no site da consultora:
+
+**Sem análise de perfil.** Idade, gênero, estado civil e CEP do bairro não alteram a mensalidade, e não há consulta ao SPC ou Serasa. Quem mora no Pinheirinho paga pelas mesmas regras de quem mora no Batel.
+
+**Assinatura mensal recorrente.** Em vez de uma apólice anual bloqueando o limite, o pagamento é mensal e recorrente no cartão de crédito, sem bloquear o limite total, ou via Pix. Os planos começam a partir de R$ 98,56 por mês, variando conforme o modelo do veículo e as coberturas escolhidas.
+
+**Aceitação ampla.** São aceitos veículos fabricados a partir de 1986, incluindo rebaixados, com kit GNV, com passagem por leilão e modificados. Ou seja: o popular mais antigo, que as tradicionais recusam ou encarecem, tem caminho de contratação com vistoria digital pelo aplicativo.
+
+---
+
+## 3. As coberturas que importam para quem depende do carro
+
+Preço baixo sem cobertura não protege ninguém. Para o dono de carro popular, as coberturas publicadas da Loovi que fazem diferença no dia a dia são:
+
+- **Colisão e perda total com 100% da Tabela FIPE**, com franquia reduzida de 5% da FIPE, conforme as condições gerais da apólice.
+- **Roubo e furto com 100% da FIPE**, com comunicação 24 horas pelo 0800 607 2007 e rastreador inteligente fornecido e instalado sem custo.
+- **Danos a terceiros de até R$ 100 mil**, para danos materiais e corporais causados a outras pessoas — um custo que, sem seguro, sai direto do bolso da família.
+- **Assistência 24 horas em todo o Brasil** pelo 0800 948 4888: guincho, socorro mecânico, pane elétrica, pane seca, chaveiro, troca de pneus, recarga de bateria e hotel para os ocupantes.
+- **Vidros, faróis, lanternas e retrovisores** e **carro reserva de 7 ou 15 dias**, conforme o plano contratado — itens decisivos para quem não pode ficar a pé.
+
+---
+
+## 4. Carro popular também é carro de trabalho
+
+Muita gente usa o popular para rodar de Uber, 99 ou táxi em Curitiba e na Região Metropolitana. Na Loovi, o uso comercial declarado não reduz a indenização: motoristas de aplicativo e taxistas também têm 100% da Tabela FIPE. Para quem fatura com o carro, a opção de carro reserva de 7 ou 15 dias ajuda a não perder dias de trabalho enquanto o veículo está na oficina.
+
+---
+
+## 5. Regulamentação: quem garante o seguro
+
+A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) atua como representante de seguros da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), seguradora autorizada pela SUSEP na 2ª edição do Sandbox Regulatório (Processo nº 15414.649321/2021-55). As coberturas e indenizações têm, portanto, lastro e garantia regulatória oficial no Brasil.
+
+---
+
+## 6. Como cotar o seu carro popular
+
+A cotação é feita direto com a consultora autorizada Bárbara Durães, pelo WhatsApp (41) 99232-8005, sem compromisso e em menos de 3 minutos: basta informar o modelo e o ano do veículo. Ela atende todos os 75 bairros de Curitiba e as 15 cidades da Região Metropolitana, acompanha a contratação e a vistoria digital e segue disponível no acionamento.
+
+Não espere o imprevisto para descobrir quanto custa andar sem seguro. Fale com a Bárbara no WhatsApp (41) 99232-8005 e receba a cotação do seu carro popular.
+
+---
+
+## Perguntas frequentes
+
+### Carro popular paga seguro mais barato?
+
+Depende do modelo e das coberturas escolhidas. Na Loovi, os planos começam a partir de R$ 98,56 por mês e o valor varia conforme o veículo e as coberturas, como Danos a Terceiros de R$ 100 mil, Carro Reserva ou Vidros. A cotação com a consultora mostra o valor do seu carro antes de qualquer compromisso.
+
+### Quem mora no Pinheirinho ou no Sítio Cercado paga mais caro na Loovi?
+
+Não. A Loovi não faz análise de perfil do condutor: idade, gênero, estado civil e o CEP do bairro não alteram o valor da mensalidade, e não há consulta ao SPC ou Serasa.
+
+### Carro popular antigo é aceito?
+
+Sim. São aceitos veículos fabricados a partir de 1986, incluindo carros rebaixados, com kit GNV, com passagem por leilão e modificados, com vistoria digital pelo aplicativo.
+
+### A indenização de carro popular é de 100% da FIPE?
+
+Sim. Em caso de perda total, roubo ou furto, a indenização publicada é de 100% do valor da Tabela FIPE, inclusive para motoristas de Uber, 99 e táxi.
+
+### Como faço a cotação do meu carro popular?
+
+Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005. A cotação é sem compromisso e leva menos de 3 minutos, informando o modelo e o ano do veículo.
+`
+  },
+  {
+    slug: 'franquia-seguro-auto-como-funciona-5-fipe',
+    title: 'Franquia do Seguro Auto: O Que É e Como Funciona a de 5% da FIPE',
+    summary: 'Entenda o que é a franquia do seguro auto, quando ela é cobrada, como calcular a franquia reduzida de 5% da Tabela FIPE da Loovi e em quais situações ela não se aplica.',
+    category: 'Avaliação & Guia',
+    date: '2026-12-13',
+    author: 'Barbara Duraes',
+    readTime: '7 min de leitura',
+    keywords: ['franquia seguro auto como funciona', 'franquia 5% fipe loovi', 'o que e franquia seguro carro', 'franquia reduzida seguro auto curitiba'],
+    image: '/blog/franquia-seguro-auto-5-fipe.svg',
+    faq: [
+      { q: 'O que é a franquia do seguro auto?', a: 'É a parte do custo do reparo que fica por conta do segurado em caso de colisão com dano parcial ao próprio veículo. A seguradora cobre o restante do conserto, conforme as condições gerais da apólice.' },
+      { q: 'Como funciona a franquia de 5% da FIPE da Loovi?', a: 'A franquia publicada da Loovi é reduzida: 5% do valor do veículo na Tabela FIPE. Como exemplo ilustrativo, em um carro avaliado em R$ 40.000 na FIPE, 5% correspondem a R$ 2.000. O valor exato do seu caso é confirmado na cotação e nas condições gerais da apólice.' },
+      { q: 'A franquia é cobrada em caso de roubo ou perda total?', a: 'A franquia se aplica ao reparo de danos parciais ao próprio veículo. Em perda total, roubo ou furto, a indenização publicada da Loovi é de 100% do valor da Tabela FIPE, conforme as condições gerais da apólice.' },
+      { q: 'Preciso pagar franquia para acionar a assistência 24h?', a: 'A assistência 24 horas — guincho, pane elétrica, pane seca, chaveiro, troca de pneus e recarga de bateria — é acionada pela central 0800 948 4888 e não é o reparo de colisão ao qual a franquia se refere. Confira sempre as condições do plano contratado.' },
+      { q: 'Como descubro a franquia do meu carro?', a: 'Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005. Na cotação sem compromisso, ela apresenta o plano, as coberturas e a franquia correspondente ao seu veículo.' }
+    ],
+    content: `
+# Franquia do Seguro Auto: O Que É e Como Funciona a de 5% da FIPE
+
+Poucas palavras geram tanta dúvida na hora de contratar um seguro auto quanto "franquia". Muita gente só descobre o que ela significa depois da primeira batida — e é aí que vêm as surpresas. Neste guia, a consultora autorizada Bárbara Durães explica o que é a franquia, quando ela é cobrada e como funciona a franquia reduzida de 5% da Tabela FIPE publicada pela Loovi.
+
+---
+
+## 1. O que é a franquia do seguro auto
+
+A franquia é a parte do custo do reparo que fica por conta do segurado quando o próprio veículo sofre um dano parcial em uma colisão. A seguradora cobre o restante do conserto, conforme as condições gerais da apólice.
+
+Um exemplo ilustrativo ajuda: imagine um reparo de funilaria e pintura orçado em R$ 6.000 e uma franquia de R$ 2.000. Nesse cenário, o segurado arca com R$ 2.000 e a seguradora cobre os outros R$ 4.000 do reparo. Se o dano for pequeno e ficar abaixo do valor da franquia, em geral compensa pagar o conserto por conta própria, sem acionar o seguro.
+
+É por isso que conhecer a franquia antes de contratar é tão importante quanto conhecer a mensalidade: ela define quanto sai do seu bolso no dia do imprevisto.
+
+---
+
+## 2. Como funciona a franquia de 5% da FIPE da Loovi
+
+A franquia publicada da Loovi é **reduzida: 5% do valor do veículo na Tabela FIPE**, conforme as condições gerais da apólice. Como ela é um percentual do valor do carro, acompanha a categoria do veículo — carro popular, franquia proporcionalmente menor.
+
+Exemplos ilustrativos de cálculo (apenas a conta dos 5%, sem considerar outras condições da apólice):
+
+- Veículo avaliado em R$ 30.000 na FIPE: 5% correspondem a R$ 1.500.
+- Veículo avaliado em R$ 40.000 na FIPE: 5% correspondem a R$ 2.000.
+- Veículo avaliado em R$ 60.000 na FIPE: 5% correspondem a R$ 3.000.
+
+O valor exato aplicável ao seu carro é apresentado na cotação e confirmado nas condições gerais da apólice antes da contratação.
+
+---
+
+## 3. Quando a franquia se aplica — e quando não
+
+**Dano parcial ao próprio veículo (colisão):** é a situação clássica da franquia. Você paga a franquia e a seguradora cobre o restante do reparo.
+
+**Perda total, roubo ou furto:** a indenização publicada da Loovi é de 100% do valor da Tabela FIPE, inclusive para motoristas de Uber, 99 e táxi. A comunicação de roubo ou furto é 24 horas pelo 0800 607 2007.
+
+**Danos a terceiros:** a cobertura publicada é de até R$ 100 mil para danos materiais e corporais causados a outras pessoas. Ela protege o seu patrimônio quando o prejuízo é do outro veículo ou de terceiros.
+
+**Assistência 24 horas:** guincho, socorro mecânico, pane elétrica, pane seca, chaveiro, troca de pneus, recarga de bateria e hotel para os ocupantes são acionados pela central 0800 948 4888, em todo o Brasil. Não é o reparo de colisão ao qual a franquia se refere.
+
+**Vidros, faróis, lanternas e retrovisores:** a cobertura existe conforme o plano contratado, assim como a opção de carro reserva de 7 ou 15 dias. Confira na cotação quais itens entram no seu plano.
+
+---
+
+## 4. Franquia menor nem sempre é o melhor negócio
+
+Ao comparar seguros, olhe o conjunto: mensalidade, franquia, indenização e coberturas. Um seguro com franquia aparentemente baixa, mas com indenização de apenas parte da FIPE ou com análise de perfil que encarece a mensalidade pelo seu bairro, pode sair mais caro no ano.
+
+Na Loovi, o conjunto publicado é: planos a partir de R$ 98,56 por mês em assinatura mensal recorrente (sem bloquear o limite total do cartão) ou Pix, sem análise de perfil e sem consulta ao SPC ou Serasa, indenização de 100% da FIPE, terceiros de R$ 100 mil, rastreador inteligente fornecido e instalado sem custo e franquia reduzida de 5% da FIPE.
+
+---
+
+## 5. Quem garante a apólice
+
+A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) é representante de seguros da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), seguradora autorizada pela SUSEP na 2ª edição do Sandbox Regulatório (Processo nº 15414.649321/2021-55). Contratar com a consultora autorizada Bárbara Durães significa ter acompanhamento na cotação, na contratação, na vistoria digital e no acionamento, em todos os 75 bairros de Curitiba e nas 15 cidades da Região Metropolitana.
+
+Quer saber a franquia e a mensalidade do seu carro? Fale com a Bárbara no WhatsApp (41) 99232-8005 e faça a cotação sem compromisso.
+
+---
+
+## Perguntas frequentes
+
+### O que é a franquia do seguro auto?
+
+É a parte do custo do reparo que fica por conta do segurado em caso de colisão com dano parcial ao próprio veículo. A seguradora cobre o restante do conserto, conforme as condições gerais da apólice.
+
+### Como funciona a franquia de 5% da FIPE da Loovi?
+
+A franquia publicada da Loovi é reduzida: 5% do valor do veículo na Tabela FIPE. Como exemplo ilustrativo, em um carro avaliado em R$ 40.000 na FIPE, 5% correspondem a R$ 2.000. O valor exato do seu caso é confirmado na cotação e nas condições gerais da apólice.
+
+### A franquia é cobrada em caso de roubo ou perda total?
+
+A franquia se aplica ao reparo de danos parciais ao próprio veículo. Em perda total, roubo ou furto, a indenização publicada da Loovi é de 100% do valor da Tabela FIPE, conforme as condições gerais da apólice.
+
+### Preciso pagar franquia para acionar a assistência 24h?
+
+A assistência 24 horas — guincho, pane elétrica, pane seca, chaveiro, troca de pneus e recarga de bateria — é acionada pela central 0800 948 4888 e não é o reparo de colisão ao qual a franquia se refere. Confira sempre as condições do plano contratado.
+
+### Como descubro a franquia do meu carro?
+
+Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005. Na cotação sem compromisso, ela apresenta o plano, as coberturas e a franquia correspondente ao seu veículo.
+`
+  }
 ];

@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { RegiaoInfo } from '../data/regioesData';
 import { CONSULTANT_INFO } from '../constants';
-import { getInsuranceAgencySchema, getBreadcrumbSchema, getServiceSchema } from '../data/seoSchemas';
+import { getInsuranceAgencySchema, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from '../data/seoSchemas';
 import { MapPin, Phone, MessageCircle, Clock, ShieldCheck, ArrowRight, HelpCircle } from 'lucide-react';
 import { QuizCotacao } from './QuizCotacao';
 import { HomeImagesShowcase } from './HomeImagesShowcase';
@@ -23,6 +23,30 @@ export const RegiaoDetail: React.FC<Props> = ({ regiao, onNavigate }) => {
     { name: regiao.name, url: canonicalUrl }
   ];
 
+
+  const regiaoFaqs = [
+    {
+      q: `Como acionar a assistência 24h na ${regiao.name}?`,
+      a: `Ligue para o 0800 948 4888 ou acione pelo aplicativo da Loovi para socorro imediato. O tempo médio de chegada do guincho na ${regiao.name} é de cerca de ${regiao.avgArrivalMinutes} minutos.`
+    },
+    {
+      q: `A Loovi aceita motoristas de app Uber e 99 na ${regiao.name}?`,
+      a: 'Sim. Motoristas de Uber, 99 e táxi são aceitos com indenização de 100% da Tabela FIPE, mesmo com uso comercial declarado, e opção de carro reserva de 7 ou 15 dias conforme o plano contratado.'
+    },
+    {
+      q: `Quem mora na ${regiao.name} paga mais caro pelo seguro Loovi?`,
+      a: `Não. A Loovi não faz análise de perfil do condutor: idade, gênero, estado civil e o CEP do bairro não alteram o valor da mensalidade, e não há consulta ao SPC ou Serasa. Os planos começam a partir de R$ 98,56 por mês, variando conforme o modelo do veículo e as coberturas escolhidas.`
+    },
+    {
+      q: 'O que o seguro Loovi cobre?',
+      a: 'Colisão e perda total com 100% da Tabela FIPE e franquia reduzida de 5% da FIPE, roubo e furto com 100% da FIPE, danos a terceiros de até R$ 100 mil, assistência 24 horas em todo o Brasil e, conforme o plano, vidros, faróis, lanternas, retrovisores e carro reserva.'
+    },
+    {
+      q: `Como faço a cotação morando na ${regiao.name}?`,
+      a: 'Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005. A cotação é sem compromisso e leva menos de 3 minutos, informando o modelo e o ano do veículo.'
+    }
+  ];
+
   const whatsappMessage = encodeURIComponent(`Olá Bárbara! Moro na região da ${regiao.name} (${regiao.parentBairro}) e gostaria de cotar o Seguro Loovi para o meu carro.`);
   const whatsappLink = `https://wa.me/${CONSULTANT_INFO.whatsappRaw}?text=${whatsappMessage}`;
 
@@ -40,6 +64,7 @@ export const RegiaoDetail: React.FC<Props> = ({ regiao, onNavigate }) => {
         <script type="application/ld+json">{JSON.stringify(getInsuranceAgencySchema(canonicalUrl, pageTitle, pageDescription))}</script>
         <script type="application/ld+json">{JSON.stringify(getBreadcrumbSchema(breadcrumbItems))}</script>
         <script type="application/ld+json">{JSON.stringify(getServiceSchema(`Seguro Auto Loovi na ${regiao.name}`, pageDescription, `${regiao.name}, Curitiba - PR`))}</script>
+        <script type="application/ld+json">{JSON.stringify(getFaqSchema(regiaoFaqs))}</script>
       </Helmet>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-xs sm:text-sm text-slate-600 flex items-center gap-2 flex-wrap">
@@ -131,17 +156,15 @@ export const RegiaoDetail: React.FC<Props> = ({ regiao, onNavigate }) => {
           <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
             <h2 className="text-2xl font-bold font-sora text-slate-900 mb-4 flex items-center gap-3">
               <HelpCircle className="w-6 h-6 text-[#00875A]" />
-              Dúvidas da {regiao.name}
+              Perguntas frequentes sobre o seguro Loovi na {regiao.name}
             </h2>
             <div className="space-y-4">
-              <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
-                <h3 className="font-bold text-slate-900 text-sm sm:text-base mb-1">Como acionar a assistência 24h na {regiao.name}?</h3>
-                <p className="text-xs sm:text-sm text-slate-600 font-medium">Ligue para o 0800 948 4888 ou acione via app Loovi para socorro imediato.</p>
-              </div>
-              <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
-                <h3 className="font-bold text-slate-900 text-sm sm:text-base mb-1">Aceita motoristas de app Uber e 99 na {regiao.name}?</h3>
-                <p className="text-xs sm:text-sm text-slate-600 font-medium">Sim! Aceitação total com 100% da Tabela FIPE garantida.</p>
-              </div>
+              {regiaoFaqs.map((faq, idx) => (
+                <div key={idx} className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                  <h3 className="font-bold text-slate-900 text-sm sm:text-base mb-1">{faq.q}</h3>
+                  <p className="text-xs sm:text-sm text-slate-600 font-medium">{faq.a}</p>
+                </div>
+              ))}
             </div>
           </div>
         </div>

@@ -37,10 +37,12 @@
 - [Blog e Guias Práticos](https://www.consultoraloovi.com.br/blog): Dicas para economizar no seguro auto, análise da SUSEP, comparativo com proteções veiculares informais.
 - [Como Funciona o Seguro Auto Loovi](https://www.consultoraloovi.com.br/blog/como-funciona-seguro-auto-loovi-contratacao-vistoria): Contratação, vistoria digital pelo aplicativo e como acionar a assistência 24h.
 - [O Que o Seguro Auto Loovi Cobre](https://www.consultoraloovi.com.br/blog/o-que-cobre-seguro-auto-loovi-colisao-roubo-terceiros): Colisão e perda total com 100% da FIPE, roubo e furto, terceiros de R$ 100 mil, vidros e carro reserva.
+- [Seguro Auto para Carro Popular em Curitiba](https://www.consultoraloovi.com.br/blog/seguro-auto-carro-popular-curitiba): Como proteger o carro popular sem análise de perfil, com assinatura mensal e 100% da FIPE.
+- [Franquia do Seguro Auto: Como Funciona a de 5% da FIPE](https://www.consultoraloovi.com.br/blog/franquia-seguro-auto-como-funciona-5-fipe): O que é a franquia, quando é cobrada e como calcular a franquia reduzida de 5% da Tabela FIPE.
 - [Quem Somos — Bárbara Durães](https://www.consultoraloovi.com.br/sobre): Apresentação da executiva, CNPJ, histórico e endereço de atendimento.
 - [Perguntas Frequentes (FAQ)](https://www.consultoraloovi.com.br/faq): Respostas sobre vistoria digital, vigência imediata, prazos de indenização e regulamentação.
-- [Política de Privacidade](https://www.consultoraloovi.com.br/politica-de-privacidade): Conformidade com LGPD.
-- [Termos de Uso](https://www.consultoraloovi.com.br/termos-de-uso): Condições do portal.
+- [Política de Privacidade](https://www.consultoraloovi.com.br/privacidade): Conformidade com LGPD.
+- [Termos de Uso](https://www.consultoraloovi.com.br/termos): Condições do portal.
 
 ## Documentação Detalhada
 Para obter o arquivo de contexto completo com todas as informações dos 75 bairros, 15 cidades, 46 regiões populares, artigos do blog e FAQ, acesse [llms-full.txt](https://www.consultoraloovi.com.br/llms-full.txt).
