@@ -79,26 +79,54 @@ export const BlogPostDetail: React.FC<Props> = ({ post, onNavigate }) => {
 
           {post.image && (
             <figure className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-              <img src={post.image} alt={post.title} className="w-full h-auto" loading="lazy" />
+              <img src={post.image} alt={post.title} width={1200} height={900} className="w-full h-auto aspect-[4/3] object-cover" loading="eager" />
               <figcaption className="px-4 py-2 text-xs text-slate-500 bg-slate-50">Imagem ilustrativa — Seguro Auto Loovi em Curitiba | Bárbara Durães (41) 99232-8005</figcaption>
             </figure>
           )}
 
           <div className="prose max-w-none text-slate-700 space-y-6 leading-relaxed text-base sm:text-lg font-normal">
-            {post.content.split('\n\n').map((paragraph, idx) => {
+            {post.content.split('\n\n').map((rawParagraph, idx) => {
+              const paragraph = rawParagraph.trim();
+              if (!paragraph) return null;
+              const renderInline = (text: string) =>
+                text.split(/(\*\*[^*]+\*\*)/g).map((part, partIdx) =>
+                  part.startsWith('**') && part.endsWith('**') ? (
+                    <strong key={partIdx} className="font-bold text-slate-900">{part.slice(2, -2)}</strong>
+                  ) : (
+                    <React.Fragment key={partIdx}>{part}</React.Fragment>
+                  )
+                );
+              if (paragraph === '---') {
+                return <hr key={idx} className="border-slate-200" />;
+              }
               if (paragraph.startsWith('# ')) {
-                return <h1 key={idx} className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-sora pt-4 mb-2">{paragraph.replace('# ', '')}</h1>;
+                return null;
               }
               if (paragraph.startsWith('## ')) {
-                return <h2 key={idx} className="text-xl sm:text-2xl font-bold text-[#6D2DBF] font-sora pt-4 mb-2">{paragraph.replace('## ', '')}</h2>;
+                return <h2 key={idx} className="text-xl sm:text-2xl font-bold text-[#6D2DBF] font-sora pt-4 mb-2">{renderInline(paragraph.replace('## ', ''))}</h2>;
               }
               if (paragraph.startsWith('### ')) {
-                return <h3 key={idx} className="text-lg font-bold text-slate-900 font-sora pt-2 mb-1">{paragraph.replace('### ', '')}</h3>;
+                return <h3 key={idx} className="text-lg font-bold text-slate-900 font-sora pt-2 mb-1">{renderInline(paragraph.replace('### ', ''))}</h3>;
               }
               if (paragraph.startsWith('> ')) {
-                return <blockquote key={idx} className="border-l-4 border-[#00875A] pl-4 py-2 italic text-slate-800 bg-white rounded-r-xl border border-slate-200 shadow-sm">{paragraph.replace('> ', '')}</blockquote>;
+                return <blockquote key={idx} className="border-l-4 border-[#00875A] pl-4 py-2 italic text-slate-800 bg-white rounded-r-xl border border-slate-200 shadow-sm">{renderInline(paragraph.replace('> ', ''))}</blockquote>;
               }
-              return <p key={idx}>{paragraph}</p>;
+              const lines = paragraph.split('\n').map((line) => line.trim()).filter(Boolean);
+              if (lines.every((line) => line.startsWith('- '))) {
+                return (
+                  <ul key={idx} className="list-disc pl-6 space-y-2">
+                    {lines.map((line, lineIdx) => <li key={lineIdx}>{renderInline(line.replace('- ', ''))}</li>)}
+                  </ul>
+                );
+              }
+              if (lines.every((line) => /^\d+\.\s/.test(line))) {
+                return (
+                  <ol key={idx} className="list-decimal pl-6 space-y-2">
+                    {lines.map((line, lineIdx) => <li key={lineIdx}>{renderInline(line.replace(/^\d+\.\s/, ''))}</li>)}
+                  </ol>
+                );
+              }
+              return <p key={idx}>{renderInline(paragraph)}</p>;
             })}
           </div>
 
