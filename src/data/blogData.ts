@@ -631,4 +631,206 @@ A assistência 24 horas — guincho, pane elétrica, pane seca, chaveiro, troca 
 Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005. Na cotação sem compromisso, ela apresenta o plano, as coberturas e a franquia correspondente ao seu veículo.
 `
   }
+,{
+    slug: 'assistencia-24h-guincho-seguro-auto-curitiba',
+    title: 'Assistência 24h do Seguro Auto: Guincho, Pane Seca, Chaveiro e Hotel em Curitiba',
+    summary: 'Guia da assistência 24 horas da Loovi: como acionar o guincho pelo 0800 948 4888, o que está incluído (pane elétrica, pane seca, chaveiro, troca de pneus, recarga de bateria e hotel) e como se preparar para uma emergência em Curitiba e em todo o Brasil.',
+    category: 'Avaliação & Guia',
+    date: '2026-12-20',
+    author: 'Barbara Duraes',
+    readTime: '7 min de leitura',
+    keywords: ['assistencia 24h seguro auto curitiba', 'guincho 24h seguro auto', 'seguro auto com guincho curitiba', '0800 948 4888 loovi'],
+    image: '/blog/assistencia-24h-guincho-seguro-auto.svg',
+    faq: [
+      { q: 'Como aciono a assistência 24h da Loovi?', a: 'Pela central nacional 0800 948 4888, que atende emergências e assistência 24 horas em todo o Brasil. Para comunicação de roubo ou furto, o canal 24 horas é o 0800 607 2007. Deixe os dois números salvos no celular antes de precisar.' },
+      { q: 'O que a assistência 24h inclui?', a: 'Conforme o publicado no site: reboque (guincho), socorro mecânico, pane elétrica, pane seca (falta de combustível), chaveiro, troca de pneus, recarga de bateria, táxi ou transporte alternativo e hotel para os ocupantes, conforme as condições do plano contratado.' },
+      { q: 'A assistência 24h atende fora de Curitiba?', a: 'Sim. A assistência publicada é nacional, em todo o Brasil, pelo 0800 948 4888 — vale em Curitiba, nos 75 bairros, nas 15 cidades da Região Metropolitana e em viagens para outros estados.' },
+      { q: 'Preciso pagar franquia para usar o guincho?', a: 'A franquia se refere ao reparo de danos parciais ao próprio veículo em caso de colisão. O acionamento da assistência 24 horas segue as condições do plano contratado; na dúvida, confirme com a consultora Bárbara Durães no WhatsApp (41) 99232-8005.' },
+      { q: 'Quem ainda não tem seguro pode cotar a Loovi com assistência 24h?', a: 'Sim. A cotação é feita com a consultora autorizada Bárbara Durães pelo WhatsApp (41) 99232-8005, sem compromisso. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas, sem análise de perfil e sem consulta ao SPC ou Serasa.' }
+    ],
+    content: `
+# Assistência 24h do Seguro Auto: Guincho, Pane Seca, Chaveiro e Hotel em Curitiba
+
+Pane não escolhe hora nem lugar: pode ser na Linha Verde no fim da tarde, no Contorno Sul de madrugada ou no meio de uma viagem pela BR-376. É nessas horas que a assistência 24 horas do seguro auto mostra o seu valor — e é sobre ela que este guia trata: o que está incluído na assistência publicada da Loovi, como acionar e como se preparar antes da emergência.
+
+---
+
+## 1. O número que resolve: 0800 948 4888
+
+A central de emergência e assistência 24 horas da Loovi é nacional: **0800 948 4888**. É por ela que você aciona o guincho e os demais serviços de socorro, em Curitiba, na Região Metropolitana e em qualquer lugar do Brasil.
+
+Para **roubo ou furto**, a comunicação 24 horas é pelo **0800 607 2007**.
+
+Salve os dois números no celular agora, com os nomes "Loovi Assistência 24h" e "Loovi Roubo e Furto". Na hora do aperto, ninguém lembra de número decorado — e procurar no meio da rodovia, com o carro parado no acostamento, é o pior cenário.
+
+---
+
+## 2. O que a assistência 24h inclui
+
+Conforme o publicado no site da consultora, a assistência 24 horas da Loovi inclui:
+
+- **Reboque (guincho)** para o veículo que não pode rodar.
+- **Socorro mecânico** no local, quando o problema pode ser resolvido na hora.
+- **Pane elétrica** e **recarga de bateria**.
+- **Pane seca** — acabou o combustível no caminho, a assistência socorre.
+- **Chaveiro**, para chave perdida, quebrada ou trancada dentro do carro.
+- **Troca de pneus** em caso de furo.
+- **Táxi ou transporte alternativo** para você não ficar parado no local.
+- **Hotel para os ocupantes** (publicado: até 5 pessoas), quando a emergência acontece longe de casa e o veículo não pode seguir viagem.
+
+As condições de cada item seguem o plano contratado e as condições gerais da apólice — confira o seu plano na cotação ou com a consultora.
+
+---
+
+## 3. Passo a passo na hora da emergência
+
+**1. Pare em local seguro.** Ligue o pisca-alerta, sinalize com o triângulo e, se possível, saia do veículo pelo lado oposto ao fluxo.
+
+**2. Ligue para 0800 948 4888.** Informe onde você está (rua, bairro, rodovia e km, ponto de referência), o que aconteceu e a placa do veículo.
+
+**3. Aguarde no local combinado.** A central direciona o prestador mais próximo — em Curitiba, o atendimento cobre os 75 bairros, do Centro ao Tatuquara, do Cabral ao Sítio Cercado.
+
+**4. Fale com a consultora.** A Bárbara Durães acompanha os clientes dela também no acionamento: avise pelo WhatsApp (41) 99232-8005 para ela registrar e acompanhar o seu caso.
+
+---
+
+## 4. Assistência não é a mesma coisa que cobertura de colisão
+
+Vale separar os conceitos, porque eles se complementam:
+
+A **assistência 24h** resolve a emergência imediata: tirar você e o carro da situação de risco. Já as **coberturas** tratam do prejuízo: colisão e perda total com indenização de 100% da Tabela FIPE, roubo e furto com 100% da FIPE, danos a terceiros de até R$ 100 mil e vidros, faróis, lanternas e retrovisores, conforme o plano.
+
+Ou seja: o guincho tira você da rodovia; a cobertura garante que o prejuízo do conserto ou da perda do veículo não saia do seu bolso, nas condições da apólice.
+
+---
+
+## 5. Quem garante o atendimento
+
+A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) é representante de seguros da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), seguradora autorizada pela SUSEP na 2ª edição do Sandbox Regulatório (Processo nº 15414.649321/2021-55). A consultora autorizada em Curitiba é Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61), com atendimento no Cabral e 100% online para todo o Brasil.
+
+Os planos começam a partir de R$ 98,56 por mês, em assinatura mensal recorrente no cartão (sem bloquear o limite total) ou Pix, sem análise de perfil e sem consulta ao SPC ou Serasa.
+
+Quer rodar com o 0800 da assistência no seu nome? Faça a cotação sem compromisso com a Bárbara no WhatsApp (41) 99232-8005.
+
+---
+
+## Perguntas frequentes
+
+### Como aciono a assistência 24h da Loovi?
+
+Pela central nacional 0800 948 4888, que atende emergências e assistência 24 horas em todo o Brasil. Para comunicação de roubo ou furto, o canal 24 horas é o 0800 607 2007. Deixe os dois números salvos no celular antes de precisar.
+
+### O que a assistência 24h inclui?
+
+Conforme o publicado no site: reboque (guincho), socorro mecânico, pane elétrica, pane seca (falta de combustível), chaveiro, troca de pneus, recarga de bateria, táxi ou transporte alternativo e hotel para os ocupantes, conforme as condições do plano contratado.
+
+### A assistência 24h atende fora de Curitiba?
+
+Sim. A assistência publicada é nacional, em todo o Brasil, pelo 0800 948 4888 — vale em Curitiba, nos 75 bairros, nas 15 cidades da Região Metropolitana e em viagens para outros estados.
+
+### Preciso pagar franquia para usar o guincho?
+
+A franquia se refere ao reparo de danos parciais ao próprio veículo em caso de colisão. O acionamento da assistência 24 horas segue as condições do plano contratado; na dúvida, confirme com a consultora Bárbara Durães no WhatsApp (41) 99232-8005.
+
+### Quem ainda não tem seguro pode cotar a Loovi com assistência 24h?
+
+Sim. A cotação é feita com a consultora autorizada Bárbara Durães pelo WhatsApp (41) 99232-8005, sem compromisso. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas, sem análise de perfil e sem consulta ao SPC ou Serasa.
+`
+  },
+  {
+    slug: 'seguro-auto-carro-com-gnv-curitiba',
+    title: 'Seguro Auto para Carro com GNV em Curitiba: Aceitação, Vistoria e Coberturas',
+    summary: 'Carro com kit GNV costuma ser recusado ou encarecido no seguro tradicional. Entenda como a Loovi aceita veículos com GNV, rebaixados, de leilão e modificados, como é a vistoria digital e quais coberturas valem para esses carros em Curitiba.',
+    category: 'Especialidades',
+    date: '2026-12-20',
+    author: 'Barbara Duraes',
+    readTime: '7 min de leitura',
+    keywords: ['seguro auto carro com gnv curitiba', 'seguro para carro a gas veicular', 'seguro carro modificado curitiba', 'seguro auto veiculo de leilao gnv'],
+    image: '/blog/seguro-auto-carro-gnv-curitiba.svg',
+    faq: [
+      { q: 'Carro com kit GNV é aceito no seguro Loovi?', a: 'Sim. Entre os veículos aceitos publicados no site estão os com kit GNV, além de rebaixados, com passagem por leilão, modificados e fabricados a partir de 1986, com vistoria digital pelo aplicativo e conforme as condições gerais da apólice.' },
+      { q: 'O GNV encarece a mensalidade?', a: 'A Loovi não faz análise de perfil do condutor (idade, gênero, estado civil e CEP não alteram o valor) e não consulta SPC ou Serasa. Os planos começam a partir de R$ 98,56 por mês e o valor do seu carro é apresentado na cotação com a consultora, conforme o veículo e as coberturas escolhidas.' },
+      { q: 'Como é a vistoria do carro com GNV?', a: 'A vistoria é digital, feita pelo aplicativo com fotos do veículo, sem precisar ir a um pátio. A consultora Bárbara Durães acompanha o passo a passo pelo WhatsApp (41) 99232-8005.' },
+      { q: 'A indenização de carro com GNV é de 100% da FIPE?', a: 'A indenização publicada para colisão com perda total, roubo ou furto é de 100% do valor da Tabela FIPE, inclusive para motoristas de Uber, 99 e táxi, conforme as condições gerais da apólice.' },
+      { q: 'Como cotar o seguro do meu carro com GNV?', a: 'Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005, informando modelo, ano e que o veículo tem kit GNV. A cotação é sem compromisso.' }
+    ],
+    content: `
+# Seguro Auto para Carro com GNV em Curitiba: Aceitação, Vistoria e Coberturas
+
+Quem instalou kit GNV para economizar no combustível conhece a outra ponta do problema: na hora de fazer seguro, muita seguradora tradicional recusa o veículo, exclui o kit da cobertura ou cobra tão caro que a economia do gás vai embora. Neste guia, a consultora autorizada Bárbara Durães explica como funciona a aceitação de carros com GNV na Loovi e o que conferir antes de contratar.
+
+---
+
+## 1. Por que o seguro tradicional complica para o carro com GNV
+
+O kit GNV é uma alteração das características originais do veículo — e o mercado tradicional trata qualquer modificação como risco extra. Na prática, o dono de carro a gás enfrenta três barreiras: recusa direta da proposta, exigência de vistoria presencial em pátio credenciado ou mensalidade majorada pelo perfil do condutor e pelo CEP onde o carro dorme, como no Boqueirão, no Cajuru ou na Cidade Industrial (CIC).
+
+Para quem roda muito — motorista de aplicativo, taxista, representante comercial ou quem cruza a Região Metropolitana todo dia — ficar sem seguro não é opção: o carro é a ferramenta de trabalho.
+
+---
+
+## 2. Como a Loovi trata o carro com GNV
+
+A aceitação publicada da Loovi é ampla. São aceitos:
+
+- Veículos **com kit GNV**.
+- Veículos **rebaixados** e **modificados**.
+- Veículos **com passagem por leilão**.
+- Veículos fabricados **a partir de 1986**, antigos incluídos.
+
+E sem as barreiras do perfil: **sem análise de perfil** do condutor (idade, gênero, estado civil e CEP do bairro não alteram a mensalidade) e **sem consulta ao SPC ou Serasa**. O pagamento é por assinatura mensal recorrente no cartão, sem bloquear o limite total, ou via Pix, com planos a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas.
+
+---
+
+## 3. Vistoria digital, sem pátio
+
+A vistoria do carro com GNV é **digital, pelo aplicativo**: você fotografa o veículo conforme as orientações e envia, sem deslocamento a pátio de vistoria. A consultora acompanha o processo e tira as dúvidas pelo WhatsApp — importante para quem usa o carro o dia todo e não pode perdê-lo por horas numa fila de vistoria presencial.
+
+Mantenha a documentação do kit GNV em dia (a regularização do kit é exigência legal de trânsito, independentemente do seguro) e informe a existência do kit já na cotação: transparência na contratação é o que garante uma indenização sem discussão depois.
+
+---
+
+## 4. As coberturas para quem roda a gás
+
+As coberturas publicadas da Loovi valem também para o carro com GNV, conforme o plano contratado:
+
+- **Colisão e perda total com 100% da Tabela FIPE**, com franquia reduzida de 5% da FIPE para veículos de passeio (mínimo de R$ 2.500), conforme as condições gerais.
+- **Roubo e furto com 100% da FIPE**, comunicação 24 horas pelo 0800 607 2007 e rastreador inteligente fornecido e instalado sem custo.
+- **Danos a terceiros de até R$ 100 mil**, para danos materiais e corporais.
+- **Assistência 24 horas em todo o Brasil** pelo 0800 948 4888: guincho, pane elétrica, pane seca, chaveiro, troca de pneus e recarga de bateria.
+- **Vidros, faróis, lanternas e retrovisores** e **carro reserva de 7 ou 15 dias**, conforme o plano — essencial para quem fatura com o carro, inclusive motoristas de Uber, 99 e táxi, que também têm 100% da FIPE.
+
+---
+
+## 5. Regulamentação
+
+A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) é representante de seguros da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), seguradora autorizada pela SUSEP na 2ª edição do Sandbox Regulatório (Processo nº 15414.649321/2021-55). Em Curitiba e na Região Metropolitana, o atendimento é da consultora autorizada Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61), no Cabral, para todos os 75 bairros e as 15 cidades da RMC.
+
+Tem carro com GNV e quer saber o valor do seu seguro? Faça a cotação sem compromisso com a Bárbara no WhatsApp (41) 99232-8005, informando modelo, ano e o kit GNV.
+
+---
+
+## Perguntas frequentes
+
+### Carro com kit GNV é aceito no seguro Loovi?
+
+Sim. Entre os veículos aceitos publicados no site estão os com kit GNV, além de rebaixados, com passagem por leilão, modificados e fabricados a partir de 1986, com vistoria digital pelo aplicativo e conforme as condições gerais da apólice.
+
+### O GNV encarece a mensalidade?
+
+A Loovi não faz análise de perfil do condutor (idade, gênero, estado civil e CEP não alteram o valor) e não consulta SPC ou Serasa. Os planos começam a partir de R$ 98,56 por mês e o valor do seu carro é apresentado na cotação com a consultora, conforme o veículo e as coberturas escolhidas.
+
+### Como é a vistoria do carro com GNV?
+
+A vistoria é digital, feita pelo aplicativo com fotos do veículo, sem precisar ir a um pátio. A consultora Bárbara Durães acompanha o passo a passo pelo WhatsApp (41) 99232-8005.
+
+### A indenização de carro com GNV é de 100% da FIPE?
+
+A indenização publicada para colisão com perda total, roubo ou furto é de 100% do valor da Tabela FIPE, inclusive para motoristas de Uber, 99 e táxi, conforme as condições gerais da apólice.
+
+### Como cotar o seguro do meu carro com GNV?
+
+Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005, informando modelo, ano e que o veículo tem kit GNV. A cotação é sem compromisso.
+`
+  }
 ];

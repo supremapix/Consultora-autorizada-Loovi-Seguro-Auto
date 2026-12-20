@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://www.consultoraloovi.com.br/blog</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,13 +32,13 @@
   </url>
   <url>
     <loc>https://www.consultoraloovi.com.br/coberturas</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.consultoraloovi.com.br/seguro-app-uber</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -927,6 +927,18 @@
   <url>
     <loc>https://www.consultoraloovi.com.br/blog/franquia-seguro-auto-como-funciona-5-fipe</loc>
     <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.consultoraloovi.com.br/blog/assistencia-24h-guincho-seguro-auto-curitiba</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.consultoraloovi.com.br/blog/seguro-auto-carro-com-gnv-curitiba</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -6,6 +6,39 @@ import { ShieldCheck, Phone, Mail, MapPin, CheckCircle2, MessageCircle, HelpCirc
 import { QuizCotacao } from './QuizCotacao';
 import { HomeImagesShowcase } from './HomeImagesShowcase';
 
+const COBERTURAS_FAQ = [
+  { q: 'O que a assistência 24h da Loovi inclui?', a: 'Reboque (guincho), socorro mecânico, pane elétrica, pane mecânica, pane seca (falta de combustível), chaveiro, troca de pneus, recarga de bateria, táxi ou transporte alternativo e hotel para até 5 pessoas, pelo 0800 948 4888, em todo o Brasil, conforme o plano contratado.' },
+  { q: 'Qual é o limite da cobertura de danos a terceiros?', a: 'Até R$ 100.000 para reparo ou indenização de danos materiais e corporais causados a outros veículos e pessoas, conforme as condições gerais da apólice.' },
+  { q: 'Como funciona a franquia das coberturas?', a: 'A franquia é reduzida: 5% da Tabela FIPE para veículos de passeio (mínimo de R$ 2.500), 8% para veículos diferenciados (mínimo de R$ 3.500) e 10% para importados (mínimo de R$ 5.000), conforme as condições gerais vigentes.' },
+  { q: 'Como funciona o carro reserva?', a: 'São 7 dias de carro reserva em caso de colisão, incêndio, roubo ou furto acionado, com opção de 7 ou 15 dias conforme o plano contratado.' },
+  { q: 'A cobertura de vidros inclui faróis e retrovisores?', a: 'Sim. A proteção de vidros completa cobre vidros laterais, vidro traseiro, para-brisa, retrovisores, lanternas e faróis, com reparo ou substituição conforme o plano contratado.' },
+];
+
+const UBER_FAQ = [
+  { q: 'Motorista de Uber e 99 perde indenização por uso comercial?', a: 'Não. A Loovi garante 100% da Tabela FIPE para perda total, roubo ou furto também para motoristas de Uber, 99, InDrive e táxi, sem descontos por uso comercial, conforme as condições gerais da apólice.' },
+  { q: 'A idade do motorista altera o valor do seguro para aplicativo?', a: 'Não. Não há análise de perfil: idade, gênero, estado civil e CEP do bairro não alteram a mensalidade, e não há consulta ao SPC ou Serasa.' },
+  { q: 'Existe carro reserva para motorista de aplicativo?', a: 'Sim. Há opção de carro reserva de 7 ou 15 dias, conforme o plano contratado, para o motorista não interromper os ganhos enquanto o veículo está parado.' },
+  { q: 'Como aciono a assistência 24h durante uma corrida?', a: 'Pela central 0800 948 4888, com atendimento em todo o Brasil: guincho, pane elétrica, pane seca, chaveiro, troca de pneus e recarga de bateria. Para roubo ou furto, a comunicação 24 horas é pelo 0800 607 2007.' },
+  { q: 'Como faço a cotação do seguro para trabalhar com aplicativo?', a: 'Direto com a consultora autorizada Bárbara Durães pelo WhatsApp (41) 99232-8005, sem compromisso, informando modelo e ano do veículo. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas.' },
+];
+
+const FaqBlock: React.FC<{ items: { q: string; a: string }[]; title: string }> = ({ items, title }) => (
+  <div className="mt-12">
+    <h2 className="text-2xl sm:text-3xl font-extrabold font-sora text-slate-900 mb-6 text-center">{title}</h2>
+    <div className="space-y-4 max-w-4xl mx-auto">
+      {items.map((item, idx) => (
+        <div key={idx} className="p-6 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm">
+          <h3 className="text-lg font-bold text-slate-900 font-sora mb-2 flex items-start gap-3">
+            <HelpCircle className="w-5 h-5 text-[#00875A] shrink-0 mt-0.5" />
+            <span>{item.q}</span>
+          </h3>
+          <p className="text-sm text-slate-600 leading-relaxed pl-8 font-medium">{item.a}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
 interface Props {
   pageType: 'sobre' | 'faq' | 'coberturas' | 'seguro-app-uber' | 'privacidade' | 'termos';
   onNavigate: (path: string) => void;
@@ -147,6 +180,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
           <title>Coberturas Completas | Seguro Auto Loovi Curitiba</title>
           <meta name="description" content="Tabela detalhada de coberturas do Seguro Auto Loovi: colisão, furto, roubo, danos a terceiros até R$ 100.000, vidros e faróis, guincho 24h e carro reserva." />
           <link rel="canonical" href="https://www.consultoraloovi.com.br/coberturas" />
+          <script type="application/ld+json">{JSON.stringify(getFaqSchema(COBERTURAS_FAQ))}</script>
         </Helmet>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -190,6 +224,8 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
             </a>
           </div>
 
+          <FaqBlock items={COBERTURAS_FAQ} title="Perguntas Frequentes sobre as Coberturas" />
+
           <HomeImagesShowcase
             title="Galeria das Coberturas Loovi"
             subtitle="Confira detalhadamente cada item de cobertura com fotos reais dos sinistros e benefícios atendidos."
@@ -206,6 +242,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
           <title>Seguro Auto para Uber, 99 e Aplicativos em Curitiba | Loovi</title>
           <meta name="description" content="Seguro especial para motoristas de aplicativo (Uber, 99, Indrive e Táxi) em Curitiba. 100% da Tabela FIPE, sem análise de perfil e com carro reserva." />
           <link rel="canonical" href="https://www.consultoraloovi.com.br/seguro-app-uber" />
+          <script type="application/ld+json">{JSON.stringify(getFaqSchema(UBER_FAQ))}</script>
         </Helmet>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -251,6 +288,10 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
               </a>
             </div>
           </div>
+        </section>
+
+        <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <FaqBlock items={UBER_FAQ} title="Perguntas Frequentes do Seguro para Uber e 99" />
         </section>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
