@@ -39,6 +39,14 @@ const FaqBlock: React.FC<{ items: { q: string; a: string }[]; title: string }> =
   </div>
 );
 
+const SOBRE_FAQ = [
+  { q: 'Quem é a consultora autorizada Loovi em Curitiba?', a: 'Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61), executiva e consultora autorizada Loovi Seguro Auto, com endereço na Rua São Pedro, 593 — Apto 504, Cabral, Curitiba/PR, e atendimento 100% online para Curitiba, Região Metropolitana e todo o Brasil.' },
+  { q: 'A Loovi é regulamentada?', a: 'Sim. A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) é representante da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), participante aprovada do Sandbox Regulatório da SUSEP, Processo nº 15414.649321/2021-55.' },
+  { q: 'Quais são os horários e canais de atendimento da consultora?', a: 'De segunda a sexta, das 9h às 17h, e aos sábados, das 9h às 13h, pelo WhatsApp (41) 99232-8005 e pelo e-mail barbara.lovvi@outlook.com. Emergências e assistência 24h: 0800 948 4888. Roubo ou furto 24h: 0800 607 2007.' },
+  { q: 'A consultora atende quais regiões?', a: 'Todos os 75 bairros de Curitiba e as 15 cidades da Região Metropolitana, com atendimento online para todo o Brasil — a contratação e a vistoria são digitais, pelo aplicativo.' },
+  { q: 'Como faço uma cotação com a Bárbara?', a: 'Direto pelo WhatsApp (41) 99232-8005, sem compromisso, informando modelo e ano do veículo. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas, sem análise de perfil e sem consulta ao SPC ou Serasa.' },
+];
+
 interface Props {
   pageType: 'sobre' | 'faq' | 'coberturas' | 'seguro-app-uber' | 'privacidade' | 'termos';
   onNavigate: (path: string) => void;
@@ -55,6 +63,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
           <title>Quem Somos | Barbara Duraes Consultora Autorizada Loovi Curitiba</title>
           <meta name="description" content="Conheça a trajetória de Bárbara Durães, consultora autorizada Loovi Seguro Auto em Curitiba, com atendimento 100% online, transparente e humanizado." />
           <link rel="canonical" href="https://www.consultoraloovi.com.br/sobre" />
+          <script type="application/ld+json">{JSON.stringify(getFaqSchema(SOBRE_FAQ))}</script>
         </Helmet>
 
         <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
@@ -117,6 +126,8 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
               </div>
             </div>
           </div>
+
+          <FaqBlock items={SOBRE_FAQ} title="Perguntas Frequentes sobre a Consultora" />
         </section>
       </div>
     );

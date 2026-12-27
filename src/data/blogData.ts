@@ -833,4 +833,191 @@ A indenização publicada para colisão com perda total, roubo ou furto é de 10
 Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005, informando modelo, ano e que o veículo tem kit GNV. A cotação é sem compromisso.
 `
   }
+,{
+    slug: 'seguro-auto-carro-hibrido-eletrico-curitiba',
+    title: 'Seguro Auto para Carros Híbridos e Elétricos em Curitiba: O Que Conferir Antes de Contratar',
+    summary: 'Híbridos e elétricos têm valor de mercado alto e peças caras. Veja o que conferir no seguro desses carros em Curitiba: indenização de 100% da FIPE, franquia de veículos diferenciados e importados, assistência 24h e vistoria digital.',
+    category: 'Especialidades',
+    date: '2026-12-27',
+    author: 'Barbara Duraes',
+    readTime: '7 min de leitura',
+    keywords: ['seguro auto carro hibrido curitiba', 'seguro carro eletrico curitiba', 'seguro auto veiculo eletrico', 'seguro hibrido 100 fipe'],
+    image: '/blog/seguro-auto-carro-hibrido-eletrico.svg',
+    faq: [
+      { q: 'Carro híbrido ou elétrico pode fazer o seguro Loovi?', a: 'A aceitação publicada da Loovi é ampla — veículos a partir de 1986, modificados e de leilão estão entre os aceitos — e a confirmação do seu modelo específico é feita na cotação com a consultora Bárbara Durães, pelo WhatsApp (41) 99232-8005, conforme as condições gerais da apólice.' },
+      { q: 'A indenização de híbrido e elétrico é de 100% da FIPE?', a: 'A indenização publicada para colisão com perda total, roubo ou furto é de 100% do valor da Tabela FIPE, conforme as condições gerais da apólice — o ponto mais importante para carros de valor alto, como híbridos e elétricos.' },
+      { q: 'Qual é a franquia de um carro híbrido ou elétrico?', a: 'Conforme o publicado em /coberturas: veículos diferenciados têm franquia reduzida de 8% da Tabela FIPE (mínimo de R$ 3.500) e importados, 10% da FIPE (mínimo de R$ 5.000). A classificação do seu modelo é confirmada na cotação.' },
+      { q: 'A assistência 24h atende carro elétrico sem bateria?', a: 'A assistência 24 horas publicada inclui reboque (guincho), socorro mecânico, pane elétrica, recarga de bateria, pane seca, chaveiro e troca de pneus, pelo 0800 948 4888 em todo o Brasil, conforme o plano contratado. Para o elétrico descarregado, o guincho leva o veículo ao ponto de recarga ou local seguro indicado pela central.' },
+      { q: 'Como cotar o seguro do meu híbrido ou elétrico?', a: 'Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005, informando modelo, ano e versão do veículo. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas, sem análise de perfil e sem consulta ao SPC ou Serasa.' }
+    ],
+    content: `
+# Seguro Auto para Carros Híbridos e Elétricos em Curitiba: O Que Conferir Antes de Contratar
+
+Curitiba está cheia de híbridos e elétricos novos: no Cabral, no Batel, no Água Verde e nas garagens com wallbox que se multiplicam pela cidade. São carros de valor alto, com peças e reparos caros — e é justamente por isso que o seguro deles pede uma leitura mais cuidadosa. Neste guia, a consultora autorizada Bárbara Durães mostra o que conferir antes de contratar.
+
+---
+
+## 1. Por que o seguro de híbrido e elétrico merece atenção redobrada
+
+Três características mudam o jogo nesses carros:
+
+- **Valor de mercado alto.** Um sinistro de perda total sem indenização integral vira um prejuízo difícil de repor. O primeiro item a conferir é se a indenização é de **100% da Tabela FIPE**.
+- **Reparo mais caro.** Faróis, sensores, para-choques com radar e componentes eletrônicos custam mais do que nos carros a combustão equivalentes. A franquia e a cobertura de vidros, faróis, lanternas e retrovisores pesam mais na decisão.
+- **Rede de reparo menor.** Em caso de colisão, o tempo de conserto pode ser maior — o **carro reserva** deixa de ser detalhe e vira item importante do plano.
+
+---
+
+## 2. O que a Loovi publica para esses veículos
+
+As coberturas publicadas no site valem conforme o plano contratado e as condições gerais da apólice:
+
+- **Colisão e perda total com 100% da Tabela FIPE.**
+- **Roubo e furto com 100% da FIPE**, com comunicação 24 horas pelo 0800 607 2007 e rastreador inteligente fornecido e instalado sem custo.
+- **Danos a terceiros de até R$ 100 mil**, materiais e corporais.
+- **Vidros, faróis, lanternas e retrovisores** — itens caros em híbridos e elétricos.
+- **Carro reserva de 7 ou 15 dias**, conforme o plano.
+- **Assistência 24 horas em todo o Brasil** pelo 0800 948 4888: guincho, socorro mecânico, pane elétrica, recarga de bateria, chaveiro e troca de pneus.
+
+E sem as barreiras do seguro tradicional: **sem análise de perfil** do condutor (idade, gênero, estado civil e CEP não alteram a mensalidade) e **sem consulta ao SPC ou Serasa**. A confirmação de aceitação do modelo específico é feita na cotação, com a consultora.
+
+---
+
+## 3. Franquia: diferenciados e importados
+
+A franquia publicada em /coberturas é reduzida e varia por tipo de veículo: 5% da Tabela FIPE para passeio (mínimo de R$ 2.500), **8% para veículos diferenciados (mínimo de R$ 3.500)** e **10% para importados (mínimo de R$ 5.000)**. Muitos híbridos e elétricos se enquadram como diferenciados ou importados — pergunte a classificação exata do seu modelo na cotação, antes de assinar, para não ter surpresa no sinistro.
+
+---
+
+## 4. Vistoria digital, sem tirar o carro da garagem
+
+A vistoria é **digital, pelo aplicativo**, com fotos do veículo — sem pátio e sem perder o carro por horas. Para quem carrega o carro em casa e usa o veículo todos os dias, é um processo que se resolve do celular, com o acompanhamento da consultora pelo WhatsApp.
+
+---
+
+## 5. Regulamentação
+
+A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) é representante de seguros da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), seguradora autorizada pela SUSEP na 2ª edição do Sandbox Regulatório (Processo nº 15414.649321/2021-55). Em Curitiba e na Região Metropolitana, o atendimento é da consultora autorizada Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61), no Cabral, para os 75 bairros e as 15 cidades da RMC.
+
+Tem um híbrido ou elétrico e quer saber o valor e as condições do seu seguro? Faça a cotação sem compromisso com a Bárbara no WhatsApp (41) 99232-8005, informando modelo, ano e versão.
+
+---
+
+## Perguntas frequentes
+
+### Carro híbrido ou elétrico pode fazer o seguro Loovi?
+
+A aceitação publicada da Loovi é ampla — veículos a partir de 1986, modificados e de leilão estão entre os aceitos — e a confirmação do seu modelo específico é feita na cotação com a consultora Bárbara Durães, pelo WhatsApp (41) 99232-8005, conforme as condições gerais da apólice.
+
+### A indenização de híbrido e elétrico é de 100% da FIPE?
+
+A indenização publicada para colisão com perda total, roubo ou furto é de 100% do valor da Tabela FIPE, conforme as condições gerais da apólice — o ponto mais importante para carros de valor alto, como híbridos e elétricos.
+
+### Qual é a franquia de um carro híbrido ou elétrico?
+
+Conforme o publicado em /coberturas: veículos diferenciados têm franquia reduzida de 8% da Tabela FIPE (mínimo de R$ 3.500) e importados, 10% da FIPE (mínimo de R$ 5.000). A classificação do seu modelo é confirmada na cotação.
+
+### A assistência 24h atende carro elétrico sem bateria?
+
+A assistência 24 horas publicada inclui reboque (guincho), socorro mecânico, pane elétrica, recarga de bateria, pane seca, chaveiro e troca de pneus, pelo 0800 948 4888 em todo o Brasil, conforme o plano contratado. Para o elétrico descarregado, o guincho leva o veículo ao ponto de recarga ou local seguro indicado pela central.
+
+### Como cotar o seguro do meu híbrido ou elétrico?
+
+Fale com a consultora autorizada Bárbara Durães no WhatsApp (41) 99232-8005, informando modelo, ano e versão do veículo. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas, sem análise de perfil e sem consulta ao SPC ou Serasa.
+`
+  },
+  {
+    slug: 'seguro-auto-nome-negativado-sem-consulta-spc-serasa',
+    title: 'Seguro Auto para Quem Está com Nome Negativado: Sem Consulta ao SPC e Serasa',
+    summary: 'Nome sujo não precisa significar carro desprotegido. Entenda como funciona o seguro auto sem consulta ao SPC e Serasa da Loovi, o pagamento por assinatura mensal e como cotar em Curitiba mesmo com restrição no CPF.',
+    category: 'Economia & Dicas',
+    date: '2026-12-27',
+    author: 'Barbara Duraes',
+    readTime: '7 min de leitura',
+    keywords: ['seguro auto nome negativado', 'seguro auto sem consulta spc serasa', 'seguro para negativado curitiba', 'seguro auto nome sujo'],
+    image: '/blog/seguro-auto-nome-negativado.svg',
+    faq: [
+      { q: 'Quem está com o nome negativado pode fazer o seguro Loovi?', a: 'Sim. Conforme o publicado no site, a Loovi não faz consulta ao SPC ou Serasa na contratação, e também não faz análise de perfil do condutor. A cotação é feita com a consultora Bárbara Durães pelo WhatsApp (41) 99232-8005.' },
+      { q: 'A restrição no CPF aumenta a mensalidade?', a: 'Não há análise de perfil: idade, gênero, estado civil, CEP e restrição de crédito não entram no cálculo publicado. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas.' },
+      { q: 'Como é o pagamento do seguro?', a: 'Por assinatura mensal recorrente no cartão de crédito, sem bloquear o limite total do cartão, ou via Pix, conforme o publicado no site — sem fidelidade, com cancelamento quando quiser, nas condições do plano.' },
+      { q: 'As coberturas são as mesmas de quem não tem restrição?', a: 'Sim, as coberturas publicadas são as do plano contratado: colisão e perda total com 100% da Tabela FIPE, roubo e furto com 100% da FIPE, terceiros até R$ 100 mil, assistência 24h em todo o Brasil e vidros, faróis, lanternas e retrovisores, conforme as condições gerais da apólice.' },
+      { q: 'Preciso de fiador ou comprovar renda para contratar?', a: 'A contratação publicada é digital, com vistoria pelo aplicativo e sem consulta ao SPC ou Serasa. Para confirmar os documentos do seu caso, fale com a consultora Bárbara Durães no WhatsApp (41) 99232-8005 — a cotação é sem compromisso.' }
+    ],
+    content: `
+# Seguro Auto para Quem Está com Nome Negativado: Sem Consulta ao SPC e Serasa
+
+Passar por um aperto financeiro já é difícil. Ficar com o carro — muitas vezes a ferramenta de trabalho — sem nenhuma proteção, por causa de uma restrição no CPF, torna tudo pior: um roubo, um furto ou uma batida sem seguro pode significar perder o veículo e a renda junto. Neste guia, a consultora autorizada Bárbara Durães explica como funciona o seguro auto sem consulta ao SPC e Serasa.
+
+---
+
+## 1. Por que o seguro tradicional barra quem está negativado
+
+No modelo tradicional, a contratação passa por análise de crédito e de perfil: a seguradora consulta SPC e Serasa, avalia idade, gênero, estado civil e o CEP onde o carro dorme. Quem está com o nome restrito costuma receber recusa direta ou uma mensalidade tão alta que o seguro fica inviável — justamente quando a pessoa menos pode correr o risco de ficar sem carro.
+
+---
+
+## 2. Como a Loovi trata quem tem restrição no CPF
+
+O modelo publicado da Loovi é o oposto: **sem consulta ao SPC ou Serasa** e **sem análise de perfil** do condutor. Idade, gênero, estado civil e CEP do bairro — no Pinheirinho, no Boqueirão, no Sítio Cercado ou em qualquer um dos 75 bairros de Curitiba — não alteram a mensalidade.
+
+O pagamento também foi pensado para caber no orçamento apertado: **assinatura mensal recorrente no cartão de crédito, sem bloquear o limite total**, ou **via Pix**, com planos a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas.
+
+---
+
+## 3. As coberturas são completas, não um plano reduzido
+
+Não se trata de um seguro de segunda linha. As coberturas publicadas são as mesmas dos demais clientes, conforme o plano contratado:
+
+- **Colisão e perda total com 100% da Tabela FIPE**, com franquia reduzida de 5% da FIPE para veículos de passeio (mínimo de R$ 2.500).
+- **Roubo e furto com 100% da FIPE**, comunicação 24 horas pelo 0800 607 2007 e rastreador inteligente fornecido e instalado sem custo.
+- **Danos a terceiros de até R$ 100 mil.**
+- **Assistência 24 horas em todo o Brasil** pelo 0800 948 4888: guincho, pane elétrica, pane seca, chaveiro, troca de pneus e recarga de bateria.
+- **Vidros, faróis, lanternas e retrovisores** e **carro reserva de 7 ou 15 dias**, conforme o plano — essencial para quem trabalha com o carro, inclusive motoristas de Uber, 99 e táxi.
+
+A aceitação também é ampla: veículos a partir de 1986, rebaixados, com GNV, de leilão e modificados, com vistoria digital pelo aplicativo.
+
+---
+
+## 4. Como contratar, passo a passo
+
+**1. Chame a consultora no WhatsApp (41) 99232-8005** e informe modelo e ano do veículo. Não é preciso mencionar a restrição: ela não é consultada.
+
+**2. Receba a cotação** com o valor do seu carro e as coberturas do plano, sem compromisso.
+
+**3. Faça a vistoria digital** pelo aplicativo, com fotos do veículo, sem sair de casa.
+
+**4. Ative a assinatura mensal** no cartão (sem bloquear o limite) ou no Pix e rode protegido.
+
+---
+
+## 5. Regulamentação
+
+A Loovi (CW Technology Ltda, CNPJ 34.504.257/0001-00) é representante de seguros da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), seguradora autorizada pela SUSEP na 2ª edição do Sandbox Regulatório (Processo nº 15414.649321/2021-55). Em Curitiba e na Região Metropolitana, o atendimento é da consultora autorizada Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61), no Cabral.
+
+Está com o nome restrito e o carro desprotegido? Faça a cotação sem compromisso com a Bárbara no WhatsApp (41) 99232-8005.
+
+---
+
+## Perguntas frequentes
+
+### Quem está com o nome negativado pode fazer o seguro Loovi?
+
+Sim. Conforme o publicado no site, a Loovi não faz consulta ao SPC ou Serasa na contratação, e também não faz análise de perfil do condutor. A cotação é feita com a consultora Bárbara Durães pelo WhatsApp (41) 99232-8005.
+
+### A restrição no CPF aumenta a mensalidade?
+
+Não há análise de perfil: idade, gênero, estado civil, CEP e restrição de crédito não entram no cálculo publicado. Os planos começam a partir de R$ 98,56 por mês, conforme o veículo e as coberturas escolhidas.
+
+### Como é o pagamento do seguro?
+
+Por assinatura mensal recorrente no cartão de crédito, sem bloquear o limite total do cartão, ou via Pix, conforme o publicado no site — sem fidelidade, com cancelamento quando quiser, nas condições do plano.
+
+### As coberturas são as mesmas de quem não tem restrição?
+
+Sim, as coberturas publicadas são as do plano contratado: colisão e perda total com 100% da Tabela FIPE, roubo e furto com 100% da FIPE, terceiros até R$ 100 mil, assistência 24h em todo o Brasil e vidros, faróis, lanternas e retrovisores, conforme as condições gerais da apólice.
+
+### Preciso de fiador ou comprovar renda para contratar?
+
+A contratação publicada é digital, com vistoria pelo aplicativo e sem consulta ao SPC ou Serasa. Para confirmar os documentos do seu caso, fale com a consultora Bárbara Durães no WhatsApp (41) 99232-8005 — a cotação é sem compromisso.
+`
+  }
 ];
