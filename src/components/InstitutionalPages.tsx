@@ -83,7 +83,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center pt-4">
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm sm:text-base font-medium">
                 <p>
-                  Atuando como consultora autorizada da **Loovi Seguro Auto** no Estado do Paraná, tenho o compromisso de levar proteção veicular democrática, justa e desburocratizada para motoristas de Curitiba, Região Metropolitana e todo o Brasil.
+                  Atuando como consultora autorizada da Loovi Seguro Auto no Estado do Paraná, tenho o compromisso de levar proteção veicular democrática, justa e desburocratizada para motoristas de Curitiba, Região Metropolitana e todo o Brasil.
                 </p>
                 <p>
                   Acredito que proteger seu patrimônio não deve exigir burocracia excessiva ou parcelas que comprometem o limite do seu cartão de crédito. Com a Loovi, você conta com tecnologia de ponta, 100% da Tabela FIPE e atendimento humanizado do primeiro contato até o acionamento de sinistros.
@@ -329,7 +329,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
           <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm space-y-6 text-slate-700 font-medium">
             <h1 className="text-3xl font-extrabold text-slate-900 font-sora mb-4">Política de Privacidade & LGPD</h1>
             <p className="text-sm leading-relaxed">
-              Esta política explica como os dados fornecidos no site da consultora autorizada **Bárbara Hanna Alves Durães** (CNPJ 40.404.570/0001-61) são tratados com total segurança em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).
+              Esta política explica como os dados fornecidos no site da consultora autorizada Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61) são tratados com total segurança em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).
             </p>
 
             <h2 className="text-xl font-bold text-slate-900 font-sora pt-2">1. Coleta de Informações</h2>
@@ -344,7 +344,7 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
 
             <h2 className="text-xl font-bold text-slate-900 font-sora pt-2">3. Seus Direitos</h2>
             <p className="text-sm leading-relaxed">
-              Você pode solicitar a exclusão ou alteração das suas informações pessoais a qualquer momento enviando um e-mail para **{CONSULTANT_INFO.email}** ou mensagem para o WhatsApp **{CONSULTANT_INFO.whatsapp}**.
+              Você pode solicitar a exclusão ou alteração das suas informações pessoais a qualquer momento enviando um e-mail para {CONSULTANT_INFO.email} ou mensagem para o WhatsApp {CONSULTANT_INFO.whatsapp}.
             </p>
           </div>
         </section>
@@ -370,12 +370,12 @@ export const InstitutionalPages: React.FC<Props> = ({ pageType, onNavigate }) =>
 
           <h2 className="text-xl font-bold text-slate-900 font-sora pt-2">1. Natureza da Página</h2>
           <p className="text-sm leading-relaxed">
-            Este site é um canal independente de divulgação mantido pela executiva e consultora autorizada **Bárbara Hanna Alves Durães** (CNPJ 40.404.570/0001-61) e não constitui o site institucional direto da matriz da Loovi.
+            Este site é um canal independente de divulgação mantido pela executiva e consultora autorizada Bárbara Hanna Alves Durães (CNPJ 40.404.570/0001-61) e não constitui o site institucional direto da matriz da Loovi.
           </p>
 
           <h2 className="text-xl font-bold text-slate-900 font-sora pt-2">2. Vínculo Regulatório</h2>
           <p className="text-sm leading-relaxed">
-            A Loovi (CW Technology Ltda) é representante oficial da **LTI Seguros S.A.** (CNPJ 47.006.254/0001-80), participante aprovada do Sandbox Regulatório da SUSEP (Processo nº 15414.649321/2021-55). Todas as condições do contrato, franquias e prazos devem ser consultados nas Condições Gerais vigentes antes da contratação.
+            A Loovi (CW Technology Ltda) é representante oficial da LTI Seguros S.A. (CNPJ 47.006.254/0001-80), participante aprovada do Sandbox Regulatório da SUSEP (Processo nº 15414.649321/2021-55). Todas as condições do contrato, franquias e prazos devem ser consultados nas Condições Gerais vigentes antes da contratação.
           </p>
         </div>
       </section>
